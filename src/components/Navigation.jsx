@@ -5,7 +5,7 @@ const Navigation = () => {
         </div>
 
         <ul>
-            <li href='#'>HOME</li>
+            <li href='#'>MENU</li>
             <li href='#'>LOCATION</li>
             <li href='#'>ABOUT</li>
             <li href='#'>CONTACT</li>
